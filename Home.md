@@ -29,3 +29,6 @@ For e.g. I can click on a Mapbox map (which uses Leaflet map internally) to esta
 
 `<input id="driveTime" type="text" style="margin-top:8px" placeholder="Drive Time in minutes..." />`
 `<div id="map" style="height:100%; position: relative;"></div>`
+
+### Sample Screenshot
+![sample drive time](https://github.com/explorer14/Leaflet.DriveTime/blob/master/sample%20drive%20time.png)
