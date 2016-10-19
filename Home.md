@@ -30,4 +30,4 @@ For e.g. I can click on a Mapbox map (which uses Leaflet map internally) to esta
 `<input id="driveTime" type="text" style="margin-top:8px" placeholder="Drive Time in minutes..." />`
 `<div id="map" style="height:100%; position: relative;"></div>`
 
-![sample dive time](https://drive.google.com/open?id=0B5LR_O4hMCBfREpnR1FINE1nQkE)
+![sample drive time](https://drive.google.com/open?id=0B5LR_O4hMCBfREpnR1FINE1nQkE)
